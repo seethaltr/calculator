@@ -1,0 +1,74 @@
+   body{
+    background-image: url("leaves.jpg");
+    background-size: cover;
+   }
+   
+   #calculator{
+            background-color: black;
+            width: 300px;
+            text-align: center;
+            padding: 20px;
+            font-size: 20px;
+            margin: auto;
+            margin-top: 50px;
+            animation: changecolor 10s infinite ;
+          
+        }
+        @keyframes changecolor{
+            0%{
+               background:linear-gradient(0deg,black,rgb(3, 23, 1),darkgreen);
+            }
+            10%{
+               background:linear-gradient(36deg,black,rgb(3, 23, 1),darkgreen);
+            }
+            20%{
+                background:linear-gradient(72deg,black,rgb(3, 23, 1),darkgreen);
+            }
+            30%{
+                background:linear-gradient(118deg,black,rgb(3, 23, 1),darkgreen);
+            }
+            40%{
+                background:linear-gradient(154deg,black,rgb(3, 23, 1),darkgreen);
+            }
+            50%{
+                background:linear-gradient(180deg,black,rgb(3, 23, 1),darkgreen);
+            }
+            60%{
+                background:linear-gradient(216deg,black,rgb(3, 23, 1),darkgreen);
+            }
+            70%{
+                background:linear-gradient(242deg,black,rgb(3, 23, 1),darkgreen);
+            }
+            80%{
+                background:linear-gradient(278deg,black,rgb(3, 23, 1),darkgreen);
+            }
+            90%{
+                background:linear-gradient(314deg,black,rgb(3, 23, 1),darkgreen);
+            }
+            100%{
+                background:linear-gradient(360deg,black,rgb(3, 23, 1),darkgreen);
+            }
+            
+        }
+        
+        #myform input{
+            width: 50px;
+            height:50px;
+            margin: 5px;
+            border: none;
+            border-radius: 10px;
+            font-style: italic;
+            font-weight: bold;
+            background:radial-gradient(white,rgb(176, 249, 172),rgb(57, 122, 48));
+        }
+        #myform input:hover{
+            background:radial-gradient(white,rgb(44, 102, 40),rgb(6, 46, 9));
+
+        }
+        #myform input[type="text"]{
+            width: 80%;
+            height: 40px;
+            background:rgb(118, 186, 126);
+        
+        }
+      
